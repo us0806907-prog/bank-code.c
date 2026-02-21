@@ -1,0 +1,32 @@
+print("welcome to Usman Bank")
+correct_email = "us0806907@gmail.com"
+correct_password = "Usman@0021"
+for attempt in range(3):
+    email = input("what is your email ")
+    password = input("what is your password ")
+    
+    if email == correct_email and password == correct_password:
+       print("welcome to Usman Bank System Access")
+       break
+    else:
+        print("Access Denoid")
+       
+print("This is your Balance")
+print("your Balance is: ")
+
+correct_balance = "$225"
+correct_Key = "1223"
+for attempt in range(3):
+    Balance = input("what is your account Balance ")
+    Key = input("what is your account Key ")
+    
+    if Balance == correct_balance and Key == correct_Key:
+        print("Your Account Balance is $225")
+        break
+    else:
+        print("infucient Balance ")
+
+
+
+
+
